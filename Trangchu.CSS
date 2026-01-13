@@ -1,0 +1,52 @@
+h1 {
+    background-color: #fde68a;
+    color: #78350f;
+    text-align: center;
+
+}
+
+.trangchu {
+    background-color: #fed7aa;
+    text-align: center;
+    ;
+
+}
+
+a {
+    text-decoration: none;
+
+    font-size: 125%;
+    color: #7c2d12
+}
+
+
+body {
+    font-family: cursive;
+    background-color: #fff7ed;
+}
+
+h2 {
+    color: #924030;
+}
+
+.pcuoi {
+    background-color: #78350f;
+    color: white;
+    text-align: center;
+}
+
+.gthieu {
+    background-color: white;
+}
+
+.doingu {
+    background-color: white;
+}
+
+.uytin {
+    background-color: white;
+}
+
+.hinhanh {
+    text-align: center;
+}
